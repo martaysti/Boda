@@ -205,12 +205,13 @@ section {
 }
 
 .iban-number {
-    letter-spacing: 1px;
     color: var(--texto-oscuro);
     font-weight: 600;
-    display: block; /* Hace que el número se coloque en la línea de abajo, mucho más bonito */
+    display: block;
     margin-top: 5px;
-    word-break: break-all; /* ESTA ES LA MAGIA: Permite partir el número si la pantalla es muy pequeña */
+    white-space: nowrap; /* Fuerza a que se mantenga en una sola línea */
+    font-size: clamp(0.75rem, 3.5vw, 1.1rem); /* Escala el tamaño del texto automáticamente para que quepa */
+    letter-spacing: 0; /* Reducimos el espaciado para ganar ancho */
 }
 
 /* Formulario RSVP */
