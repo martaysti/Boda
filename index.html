@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boda Marta & Sti</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Fuentes elegantes con variantes en negrita (wght 600 y 700) -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Portada / Hero -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="names-main">Marta & Sti</h1>
+            <h2 class="hero-title">🎉 Sí, queremos… ¡y contigo!</h2>
+            <p class="hero-subtitle">Nos hace mucha ilusión invitarte a nuestra boda.<br>¡Será un placer poder compartirlo contigo! 💕🥂</p>
+        </div>
+        
+        <!-- Collage de las 8 fotos -->
+        <div class="collage">
+            <img src="img/pareja1.jpg" alt="Marta y Sti 1" class="foto">
+            <img src="img/pareja2.jpg" alt="Marta y Sti 2" class="foto">
+            <img src="img/pareja3.jpg" alt="Marta y Sti 3" class="foto">
+            <img src="img/pareja4.jpg" alt="Marta y Sti 4" class="foto">
+            <img src="img/pareja5.jpg" alt="Marta y Sti 5" class="foto">
+            <img src="img/pareja6.jpg" alt="Marta y Sti 6" class="foto">
+            <img src="img/pareja7.jpg" alt="Marta y Sti 7" class="foto">
+            <img src="img/pareja8.jpg" alt="Marta y Sti 8" class="foto">
+        </div>
+    </header>
+
+    <!-- Información de la boda -->
+    <section class="info">
+        <h2 class="section-title">Detalles del gran día</h2>
+        <div class="details-grid">
+            <div class="detail-card">
+                <div class="icon"></div>
+                <h3>Fecha</h3>
+                <p>12 / 09 / 2026</p>
+            </div>
+            <div class="detail-card">
+                <div class="icon"></div>
+                <h3>Hora</h3>
+                <p>18:45h</p>
+            </div>
+            <div class="detail-card full-width">
+                <div class="icon"></div>
+                <h3>Lugar</h3>
+                <p class="venue-name">Villa Laureana - Espacio Boho</p>
+                <p class="venue-address">Carr. de Burgos, Km 23, 100, 28709 San Sebastián de los Reyes, Madrid</p>
+            </div>
+        </div>
+        
+        <!-- Galería del lugar de la boda (las 3 fotos) -->
+        <div class="venue-gallery">
+            <img src="img/lugar.jpg" alt="Villa Laureana 1">
+            <img src="img/lugar1.jpg" alt="Villa Laureana 2">
+            <img src="img/lugar2.jpg" alt="Villa Laureana 3">
+        </div>
+    </section>
+
+    <!-- Sección del IBAN / Regalo -->
+    <section class="gift">
+        <div class="gift-card">
+            <h2 class="section-title title-small">Un pequeño detalle</h2>
+            <p>Si además quieres echarnos una mano para empezar esta nueva etapa juntos, te dejamos nuestro IBAN (aunque lo más importante para nosotros es poder celebrar este día contigo ❤️)</p>
+            <div class="iban-box">
+                <span> IBAN:</span>
+                <strong class="iban-number">ES3301286010130100048785</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario de Confirmación (RSVP) -->
+    <section class="rsvp">
+        <h2 class="section-title">Confirmación de asistencia</h2>
+        <div class="rsvp-intro">
+            <p>En este formulario podrás confirmar si vienes, y ayudarnos con algunos detalles para organizarlo lo mejor posible. <strong>Por favor, rellenad uno por persona.</strong></p>
+            <p class="thanks-text">Gracias por estar ahí y por acompañarnos en un día tan especial.</p>
+            <p class="signature">Marta y Sti</p>
+        </div>
+        
+        <!-- Formulario configurado para Web3Forms -->
+        <form action="https://api.web3forms.com/submit" method="POST" class="rsvp-form">
+            
+            <!-- ¡IMPORTANTE! Reemplaza esto por tu Access Key real -->
+            <input type="hidden" name="access_key" value="e06a8219-0ba9-444f-b14c-c41f28e61986">
+            
+            <!-- Campo de seguridad anti-spam (no se ve en la web) -->
+            <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+            <div class="form-group">
+                <label for="nombre">Nombre y Apellidos:</label>
+                <input type="text" id="nombre" name="Nombre" required placeholder="Tu nombre completo">
+            </div>
+
+            <div class="form-group">
+                <label>¿Asistirás a la boda?</label>
+                <div class="radio-group">
+                    <label class="radio-label">
+                        <input type="radio" name="Asistencia" value="Sí, allí estaré" required> Sí, ¡allí estaré! 🥂
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="Asistencia" value="No puedo asistir"> No podré asistir 😔
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="alergias">¿Tienes alguna alergia o intolerancia alimentaria? (gluten, lácteos, futos secos, etc.) Si es que no, escribe "No".</label>
+                <input type="text" id="alergias" name="Alergias" placeholder="Ej: Celíaco, alergia a los frutos secos, vegano, ninguna...">
+            </div>
+
+            <div class="form-group">
+                <label for="cancion">¿Alguna canción que no puede faltar en la fiesta?</label>
+                <input type="text" id="cancion" name="Cancion" placeholder="Título y Artista">
+            </div>
+
+            <button type="submit" class="btn-submit">Enviar Confirmación</button>
+        </form>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>Marta & Sti — 2026</p>
+    </footer>
+
+</body>
+</html>
